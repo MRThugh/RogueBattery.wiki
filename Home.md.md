@@ -5,7 +5,6 @@ _**It shows percentage, charging status, temperature, sends happy notifications,
 
 Quick links:
 - [Installation & Setup](Installation-&-Setup)
-- [How to Use](Usage-Guide)
 - [Customize it](Customization-&-Advanced)
 - [FAQ & Troubleshooting](FAQ-&-Troubleshooting)
 - [Changelog](Changelog)
